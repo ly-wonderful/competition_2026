@@ -36,11 +36,17 @@ export default function Layout({ children, currentPageName }) {
                 className="h-32 md:h-40 w-auto"
               />
               <div className="h-24 md:h-32 w-1 bg-white/30 mx-4"></div>
-              <img 
-                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/7db741680_logo-D-TjlNlJ.png" 
-                alt="DFW IT Association" 
-                className="h-32 md:h-40 w-auto"
-              />
+              <div className="flex items-center gap-4">
+                <img 
+                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/7db741680_logo-D-TjlNlJ.png" 
+                  alt="DFW IT Association" 
+                  className="h-32 md:h-40 w-auto"
+                />
+                <div className="text-white">
+                  <div className="text-2xl md:text-3xl font-bold tracking-tight">DFW IT</div>
+                  <div className="text-xl md:text-2xl font-light tracking-wide">Association</div>
+                </div>
+              </div>
             </Link>
           </div>
 
