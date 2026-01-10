@@ -34,7 +34,15 @@ export default function Layout({ children, currentPageName }) {
                 alt="DFW 2026 AI & Startup Competition" 
                 className="h-16 md:h-20 w-auto"
               />
-              <span className="text-white/80 text-sm md:text-base">| DFW IT Association</span>
+              <div className="flex items-center gap-2">
+                <span className="text-white/80 text-lg md:text-xl">|</span>
+                <img 
+                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/93f8d9bbc_DFWIT-logo.jpg" 
+                  alt="DFW IT Association" 
+                  className="h-8 md:h-10 w-auto"
+                />
+                <span className="text-white/80 text-base md:text-lg font-medium">DFW IT Association</span>
+              </div>
             </Link>
 
             {/* Desktop Nav */}
