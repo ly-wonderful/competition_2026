@@ -31,9 +31,9 @@ export default function Layout({ children, currentPageName }) {
           <div className="flex items-center justify-start h-32 md:h-40 border-b border-indigo-700/30">
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
-                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
+                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/ad964ce8b_logo_wo_bg.png" 
                 alt="DFW 2026 AI & Startup Competition" 
-                className="h-32 md:h-40 w-auto"
+                className="h-20 md:h-24 w-auto object-contain"
               />
               <div className="h-24 md:h-32 w-1 bg-white/30 mx-4"></div>
               <div className="flex items-center gap-4">
