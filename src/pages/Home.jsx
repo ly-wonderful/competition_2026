@@ -78,13 +78,13 @@ export default function Home() {
               <span>2026 Competition Now Open</span>
             </div>
             
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6">
-              <span className="bg-gradient-to-r from-white via-indigo-200 to-violet-200 bg-clip-text text-transparent">
-                DFW AI & Startup
-              </span>
-              <br />
-              <span className="text-white">Competition</span>
-            </h1>
+            <div className="mb-8 flex justify-center">
+              <img 
+                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/ce36f129a_ChatGPTImageJan10202611_49_00AM.png" 
+                alt="DFW AI & Startup Competition"
+                className="w-full max-w-2xl h-auto"
+              />
+            </div>
             
             <p className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-10">
               Join the premier AI innovation event in Texas. Showcase your groundbreaking solutions, 
