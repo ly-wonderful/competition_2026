@@ -33,7 +33,7 @@ export default function Layout({ children, currentPageName }) {
               <img 
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/ad964ce8b_logo_wo_bg.png" 
                 alt="DFW 2026 AI & Startup Competition" 
-                className="h-20 md:h-24 w-auto object-contain"
+                className="h-80 md:h-96 w-auto object-contain"
               />
               <div className="h-24 md:h-32 w-1 bg-white/30 mx-4"></div>
               <div className="flex items-center gap-4">
