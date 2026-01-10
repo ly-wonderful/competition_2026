@@ -28,12 +28,13 @@ export default function Layout({ children, currentPageName }) {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-indigo-950 to-indigo-800 backdrop-blur-xl border-b border-indigo-700/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
-            <Link to={createPageUrl('Home')} className="flex items-center">
+            <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/052920bcf_logo.png" 
                 alt="DFW 2026 AI & Startup Competition" 
                 className="h-12 md:h-14 w-auto"
               />
+              <span className="text-white/80 text-sm md:text-base">| DFW IT Association</span>
             </Link>
 
             {/* Desktop Nav */}
