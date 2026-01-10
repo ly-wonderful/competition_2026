@@ -22,7 +22,7 @@ export default function Home() {
   const features = [
     {
       icon: Trophy,
-      title: '$50,000 in Prizes',
+      title: '$$$ in Prizes',
       description: 'Cash prizes, mentorship opportunities, and investor connections await the winners.'
     },
     {
@@ -51,7 +51,7 @@ export default function Home() {
 
   const stats = [
     { value: '200+', label: 'Teams Expected' },
-    { value: '$50K', label: 'Prize Pool' },
+    { value: '$$$', label: 'Prize Pool' },
     { value: '50+', label: 'Industry Mentors' },
     { value: '30+', label: 'Partner Companies' }
   ];
@@ -88,7 +88,7 @@ export default function Home() {
             
             <p className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-10">
               Join the premier AI innovation event in Texas. Showcase your groundbreaking solutions, 
-              compete for $50,000 in prizes, and connect with industry leaders.
+              compete for amazing prizes, and connect with industry leaders.
             </p>
             
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -334,7 +334,7 @@ export default function Home() {
               </h2>
               <p className="text-indigo-100 text-lg max-w-2xl mx-auto mb-8">
                 Don't miss your chance to be part of the DFW AI revolution. Register your team today 
-                and compete for $50,000 in prizes.
+                and compete for amazing prizes.
               </p>
               <Link to={createPageUrl('Register')}>
                 <Button size="lg" className="bg-white text-indigo-600 hover:bg-indigo-50 px-8 py-6 text-lg rounded-xl shadow-lg">

@@ -95,9 +95,9 @@ export default function Rules() {
   ];
 
   const prizes = [
-    { place: '1st Place', amount: '$25,000', color: 'from-yellow-400 to-amber-500' },
-    { place: '2nd Place', amount: '$15,000', color: 'from-slate-300 to-slate-400' },
-    { place: '3rd Place', amount: '$10,000', color: 'from-amber-600 to-amber-700' },
+    { place: '1st Place', amount: '$$$', color: 'from-yellow-400 to-amber-500' },
+    { place: '2nd Place', amount: '$$$', color: 'from-slate-300 to-slate-400' },
+    { place: '3rd Place', amount: '$$$', color: 'from-amber-600 to-amber-700' },
   ];
 
   return (
@@ -131,7 +131,7 @@ export default function Rules() {
             <CardContent className="p-8">
               <div className="flex items-center justify-center gap-3 mb-6">
                 <Award className="w-6 h-6" />
-                <h2 className="text-2xl font-bold">Prize Pool: $50,000</h2>
+                <h2 className="text-2xl font-bold">Prize Pool: TBD</h2>
               </div>
               <div className="grid md:grid-cols-3 gap-4">
                 {prizes.map((prize, index) => (
