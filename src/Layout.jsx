@@ -28,7 +28,7 @@ export default function Layout({ children, currentPageName }) {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-indigo-950 to-indigo-800 backdrop-blur-xl border-b border-indigo-700/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Logo Section */}
-          <div className="flex items-center justify-center h-32 md:h-40 border-b border-indigo-700/30">
+          <div className="flex items-center justify-start h-32 md:h-40 border-b border-indigo-700/30">
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
