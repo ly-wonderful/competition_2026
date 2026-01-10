@@ -28,14 +28,12 @@ export default function Layout({ children, currentPageName }) {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-200/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
-            <Link to={createPageUrl('Home')} className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center">
-                <Brain className="w-5 h-5 text-white" />
-              </div>
-              <div className="hidden sm:block">
-                <span className="font-bold text-slate-900">DFW AI Competition</span>
-                <span className="text-xs text-slate-500 block -mt-0.5">2026</span>
-              </div>
+            <Link to={createPageUrl('Home')} className="flex items-center">
+              <img 
+                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/052920bcf_logo.png" 
+                alt="DFW 2026 AI & Startup Competition" 
+                className="h-12 md:h-14 w-auto"
+              />
             </Link>
 
             {/* Desktop Nav */}
@@ -115,15 +113,13 @@ export default function Layout({ children, currentPageName }) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="md:col-span-2">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-500 flex items-center justify-center">
-                  <Brain className="w-5 h-5 text-white" />
-                </div>
-                <div>
-                  <span className="font-bold">DFW AI & Startup Competition</span>
-                  <span className="text-xs text-slate-400 block">2026 Edition</span>
-                </div>
-                </div>
+              <div className="mb-4">
+                <img 
+                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/052920bcf_logo.png" 
+                  alt="DFW 2026 AI & Startup Competition" 
+                  className="h-16 w-auto"
+                />
+              </div>
                 <p className="text-slate-400 text-sm max-w-md">
                 Hosted by{' '}
                 <a 
