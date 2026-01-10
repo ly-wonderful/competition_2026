@@ -25,25 +25,16 @@ export default function Layout({ children, currentPageName }) {
       `}</style>
       
       {/* Navigation */}
-      <nav 
-        className="fixed top-0 left-0 right-0 z-50 border-b border-white/20 relative"
-        style={{
-          backgroundImage: 'url(https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/ce36f129a_ChatGPTImageJan10202611_49_00AM.png)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundRepeat: 'no-repeat'
-        }}
-      >
-        <div className="absolute inset-0 bg-slate-900/80 backdrop-blur-sm"></div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-200/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-400 to-violet-400 flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center">
                 <Brain className="w-5 h-5 text-white" />
               </div>
               <div className="hidden sm:block">
-                <span className="font-bold text-white">DFW AI Competition</span>
-                <span className="text-xs text-slate-300 block -mt-0.5">2026</span>
+                <span className="font-bold text-slate-900">DFW AI Competition</span>
+                <span className="text-xs text-slate-500 block -mt-0.5">2026</span>
               </div>
             </Link>
 
@@ -55,8 +46,8 @@ export default function Layout({ children, currentPageName }) {
                   to={createPageUrl(link.page)}
                   className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                     currentPageName === link.page
-                      ? 'bg-white/20 text-white'
-                      : 'text-white/90 hover:text-white hover:bg-white/10'
+                      ? 'bg-indigo-50 text-indigo-700'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
                   }`}
                 >
                   {link.name}
@@ -71,7 +62,7 @@ export default function Layout({ children, currentPageName }) {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden p-2 rounded-lg hover:bg-white/10 text-white"
+              className="md:hidden p-2 rounded-lg hover:bg-slate-100"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -86,7 +77,7 @@ export default function Layout({ children, currentPageName }) {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
-              className="md:hidden bg-slate-900/95 backdrop-blur-sm border-t border-white/10"
+              className="md:hidden bg-white border-t border-slate-100"
             >
               <div className="px-4 py-4 space-y-2">
                 {navLinks.map((link) => (
@@ -96,8 +87,8 @@ export default function Layout({ children, currentPageName }) {
                     onClick={() => setMobileMenuOpen(false)}
                     className={`block px-4 py-3 rounded-lg text-sm font-medium ${
                       currentPageName === link.page
-                        ? 'bg-white/20 text-white'
-                        : 'text-white/90'
+                        ? 'bg-indigo-50 text-indigo-700'
+                        : 'text-slate-600'
                     }`}
                   >
                     {link.name}
@@ -124,13 +115,15 @@ export default function Layout({ children, currentPageName }) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="md:col-span-2">
-              <div className="mb-4">
-                <img 
-                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/ce36f129a_ChatGPTImageJan10202611_49_00AM.png" 
-                  alt="DFW AI & Startup Competition"
-                  className="h-12 w-auto"
-                />
-              </div>
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-500 flex items-center justify-center">
+                  <Brain className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <span className="font-bold">DFW AI & Startup Competition</span>
+                  <span className="text-xs text-slate-400 block">2026 Edition</span>
+                </div>
+                </div>
                 <p className="text-slate-400 text-sm max-w-md">
                 Hosted by{' '}
                 <a 
