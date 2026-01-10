@@ -41,7 +41,6 @@ export default function Layout({ children, currentPageName }) {
                   alt="DFW IT Association" 
                   className="h-16 md:h-20 w-auto"
                 />
-                <span className="text-white/80 text-base md:text-lg font-medium">DFW IT Association</span>
               </div>
             </Link>
 
