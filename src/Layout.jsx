@@ -25,7 +25,7 @@ export default function Layout({ children, currentPageName }) {
       `}</style>
       
       {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-[#002855]/95 backdrop-blur-xl border-b border-blue-900/50">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-900/95 backdrop-blur-xl border-b border-slate-700/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
             <Link to={createPageUrl('Home')} className="flex items-center">
@@ -75,7 +75,7 @@ export default function Layout({ children, currentPageName }) {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
-              className="md:hidden bg-[#002855] border-t border-blue-900/50"
+              className="md:hidden bg-slate-900 border-t border-slate-700/50"
             >
               <div className="px-4 py-4 space-y-2">
                 {navLinks.map((link) => (
