@@ -32,7 +32,7 @@ export default function Layout({ children, currentPageName }) {
               <img 
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
                 alt="DFW 2026 AI & Startup Competition" 
-                className="h-12 md:h-14 w-auto"
+                className="h-16 md:h-20 w-auto"
               />
               <span className="text-white/80 text-sm md:text-base">| DFW IT Association</span>
             </Link>
