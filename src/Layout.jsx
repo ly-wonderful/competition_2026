@@ -30,7 +30,7 @@ export default function Layout({ children, currentPageName }) {
           <div className="flex items-center justify-between h-16 md:h-20">
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
-                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/052920bcf_logo.png" 
+                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
                 alt="DFW 2026 AI & Startup Competition" 
                 className="h-12 md:h-14 w-auto"
               />
@@ -116,7 +116,7 @@ export default function Layout({ children, currentPageName }) {
             <div className="md:col-span-2">
               <div className="mb-4">
                 <img 
-                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/052920bcf_logo.png" 
+                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
                   alt="DFW 2026 AI & Startup Competition" 
                   className="h-16 w-auto"
                 />
