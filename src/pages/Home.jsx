@@ -165,8 +165,16 @@ export default function Home() {
               Where Innovation Meets Opportunity
             </h2>
             <p className="text-slate-600 text-lg leading-relaxed mb-6">
-              The DFW AI & Startup Competition, hosted by the DFW IT Association, is the region's 
-              flagship event for artificial intelligence innovation. We bring together the brightest 
+              The DFW AI & Startup Competition, hosted by the{' '}
+              <a 
+                href="https://dfwit.org/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-indigo-600 hover:text-indigo-700 font-medium underline"
+              >
+                DFW IT Association
+              </a>
+              , is the region's flagship event for artificial intelligence innovation. We bring together the brightest 
               minds from universities, startups, and enterprises to showcase groundbreaking AI solutions.
             </p>
             <p className="text-slate-600 text-lg leading-relaxed mb-8">

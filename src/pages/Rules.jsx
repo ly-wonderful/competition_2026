@@ -201,7 +201,15 @@ export default function Rules() {
                 <div>
                   <h3 className="font-semibold text-amber-800 mb-2">Important Notice</h3>
                   <p className="text-amber-700 text-sm">
-                    DFW IT Association reserves the right to modify these rules at any time. 
+                    <a 
+                      href="https://dfwit.org/" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="font-medium hover:underline"
+                    >
+                      DFW IT Association
+                    </a>
+                    {' '}reserves the right to modify these rules at any time. 
                     Participants will be notified of any changes via email. By registering, 
                     you acknowledge that you have read, understood, and agree to comply with 
                     all rules and regulations of the competition.

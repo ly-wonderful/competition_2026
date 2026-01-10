@@ -123,10 +123,19 @@ export default function Layout({ children, currentPageName }) {
                   <span className="font-bold">DFW AI & Startup Competition</span>
                   <span className="text-xs text-slate-400 block">2026 Edition</span>
                 </div>
-              </div>
-              <p className="text-slate-400 text-sm max-w-md">
-                Hosted by DFW IT Association, bringing together the brightest minds in AI and startups across the Dallas-Fort Worth metroplex.
-              </p>
+                </div>
+                <p className="text-slate-400 text-sm max-w-md">
+                Hosted by{' '}
+                <a 
+                  href="https://dfwit.org/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-indigo-400 hover:text-indigo-300 transition-colors underline"
+                >
+                  DFW IT Association
+                </a>
+                , bringing together the brightest minds in AI and startups across the Dallas-Fort Worth metroplex.
+                </p>
             </div>
             <div>
               <h4 className="font-semibold mb-4">Quick Links</h4>
@@ -145,8 +154,25 @@ export default function Layout({ children, currentPageName }) {
             <div>
               <h4 className="font-semibold mb-4">Contact</h4>
               <div className="space-y-2 text-slate-400 text-sm">
-                <p>info@dfwit.org</p>
+                <p>
+                  <a 
+                    href="mailto:info@dfwit.org"
+                    className="hover:text-white transition-colors"
+                  >
+                    info@dfwit.org
+                  </a>
+                </p>
                 <p>Dallas-Fort Worth, TX</p>
+                <p>
+                  <a 
+                    href="https://dfwit.org/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                  >
+                    dfwit.org
+                  </a>
+                </p>
               </div>
             </div>
           </div>
