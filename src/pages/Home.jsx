@@ -15,7 +15,8 @@ import {
   Brain,
   Sparkles,
   Target,
-  Award
+  Award,
+  Building2
 } from 'lucide-react';
 
 export default function Home() {
