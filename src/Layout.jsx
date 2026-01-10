@@ -35,7 +35,7 @@ export default function Layout({ children, currentPageName }) {
                 className="h-16 md:h-20 w-auto"
               />
               <div className="flex items-center gap-2">
-                <span className="text-white/80 text-lg md:text-xl">|</span>
+                <span className="text-white/80 text-5xl md:text-6xl font-thin">|</span>
                 <img 
                   src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/93f8d9bbc_DFWIT-logo.jpg" 
                   alt="DFW IT Association" 
