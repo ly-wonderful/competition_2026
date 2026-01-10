@@ -27,19 +27,19 @@ export default function Layout({ children, currentPageName }) {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-indigo-950 to-indigo-800 backdrop-blur-xl border-b border-indigo-700/50">
         <div className="max-w-7xl mx-auto pr-4 sm:pr-6 lg:pr-8">
-          <div className="flex items-center justify-between h-16 md:h-20">
+          <div className="flex items-center justify-between h-32 md:h-40">
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
                 alt="DFW 2026 AI & Startup Competition" 
-                className="h-16 md:h-20 w-auto"
+                className="h-32 md:h-40 w-auto"
               />
               <div className="flex items-center gap-2">
                 <span className="text-white/80 text-5xl md:text-6xl font-thin">|</span>
                 <img 
                   src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/7db741680_logo-D-TjlNlJ.png" 
                   alt="DFW IT Association" 
-                  className="h-16 md:h-20 w-auto"
+                  className="h-32 md:h-40 w-auto"
                 />
               </div>
             </Link>
@@ -112,7 +112,7 @@ export default function Layout({ children, currentPageName }) {
       </nav>
 
       {/* Main Content */}
-      <main className="pt-16 md:pt-20">
+      <main className="pt-32 md:pt-40">
         {children}
       </main>
 
