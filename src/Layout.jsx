@@ -26,8 +26,9 @@ export default function Layout({ children, currentPageName }) {
       
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-indigo-950 to-indigo-800 backdrop-blur-xl border-b border-indigo-700/50">
-        <div className="max-w-7xl mx-auto pr-4 sm:pr-6 lg:pr-8">
-          <div className="flex items-center justify-between h-32 md:h-40">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          {/* Logo Section */}
+          <div className="flex items-center justify-center h-32 md:h-40 border-b border-indigo-700/30">
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69628e0c22535784abf9189a/c5776eea2_logo.png" 
@@ -43,9 +44,12 @@ export default function Layout({ children, currentPageName }) {
                 />
               </div>
             </Link>
+          </div>
 
+          {/* Navigation Section */}
+          <div className="flex items-center justify-between h-16">
             {/* Desktop Nav */}
-            <div className="hidden md:flex items-center gap-1">
+            <div className="hidden md:flex items-center gap-1 mx-auto">
               {navLinks.map((link) => (
                 <Link
                   key={link.page}
@@ -68,7 +72,7 @@ export default function Layout({ children, currentPageName }) {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden p-2 rounded-lg hover:bg-white/10 text-white"
+              className="md:hidden p-2 rounded-lg hover:bg-white/10 text-white mx-auto"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -112,7 +116,7 @@ export default function Layout({ children, currentPageName }) {
       </nav>
 
       {/* Main Content */}
-      <main className="pt-32 md:pt-40">
+      <main className="pt-48 md:pt-56">
         {children}
       </main>
 
