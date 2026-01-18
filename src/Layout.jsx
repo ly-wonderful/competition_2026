@@ -12,6 +12,7 @@ export default function Layout({ children, currentPageName }) {
     { name: 'Home', page: 'Home' },
     { name: 'Register', page: 'Register' },
     { name: 'Participants', page: 'Participants' },
+    { name: 'Sponsors', page: 'Sponsors' },
     { name: 'Rules & Terms', page: 'Rules' },
   ];
 
