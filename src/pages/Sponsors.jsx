@@ -108,13 +108,6 @@ export default function Sponsors() {
     }
   ];
 
-  const stats = [
-    { value: '200+', label: 'Expected Teams' },
-    { value: '1000+', label: 'Tech Professionals' },
-    { value: '50K+', label: 'Social Media Reach' },
-    { value: '30+', label: 'Partner Organizations' }
-  ];
-
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
@@ -151,28 +144,6 @@ export default function Sponsors() {
               </a>
             </div>
           </motion.div>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="py-12 bg-slate-50 border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1 * index }}
-                className="text-center"
-              >
-                <div className="text-4xl md:text-5xl font-bold text-indigo-600 mb-2">
-                  {stat.value}
-                </div>
-                <div className="text-slate-600">{stat.label}</div>
-              </motion.div>
-            ))}
-          </div>
         </div>
       </section>
 
