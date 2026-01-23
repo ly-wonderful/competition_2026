@@ -1,5 +1,5 @@
 import React from 'react';
-import { base44 } from '@/api/base44Client';
+import { apiClient } from '@/api/apiClient';
 import { useQuery } from '@tanstack/react-query';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -58,7 +58,7 @@ const COLORS = ['#6366f1', '#8b5cf6', '#a855f7', '#d946ef', '#ec4899', '#f43f5e'
 export default function Participants() {
   const { data: participants = [], isLoading } = useQuery({
     queryKey: ['participants'],
-    queryFn: () => base44.entities.Participant.list('-created_date'),
+    queryFn: () => apiClient.entities.Participant.list('-created_date'),
   });
 
   // Calculate statistics

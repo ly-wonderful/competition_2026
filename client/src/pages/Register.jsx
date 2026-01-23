@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { base44 } from '@/api/base44Client';
+import { apiClient } from '@/api/apiClient';
 import { useNavigate } from 'react-router-dom';
 import { createPageUrl } from '../utils';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -90,7 +90,7 @@ export default function Register() {
 
   const handleSubmit = async () => {
     setIsSubmitting(true);
-    await base44.entities.Participant.create(formData);
+    await apiClient.entities.Participant.create(formData);
     setIsSuccess(true);
     setIsSubmitting(false);
   };
