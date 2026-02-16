@@ -9,6 +9,18 @@ import dfwLogo from '@/assets/logo-D-TjlNlJ.png';
 
 export default function Layout({ children, currentPageName }) {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
+  const [isScrolled, setIsScrolled] = React.useState(false);
+
+  React.useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const navLinks = [
     { name: 'Home', page: 'Home' },
@@ -31,19 +43,31 @@ export default function Layout({ children, currentPageName }) {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-indigo-950 to-indigo-800 backdrop-blur-xl border-b border-indigo-700/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Logo Section */}
-          <div className="flex items-center justify-start h-32 md:h-40 border-b border-indigo-700/30">
+          <div
+            className={`flex items-center justify-start border-b border-indigo-700/30 transition-all duration-300 ${
+              isScrolled ? 'h-20 md:h-24' : 'h-32 md:h-40'
+            }`}
+          >
             <Link to={createPageUrl('Home')} className="flex items-center gap-3">
               <img 
                 src={logoWoBg} 
                 alt="DFW 2026 AI & Startup Competition" 
-                className="h-80 md:h-96 w-auto object-contain"
+                className={`w-auto object-contain transition-all duration-300 ${
+                  isScrolled ? 'h-40 md:h-48' : 'h-80 md:h-96'
+                }`}
               />
-              <div className="h-24 md:h-32 w-1 bg-white/30 mx-4"></div>
+              <div
+                className={`w-1 bg-white/30 mx-4 transition-all duration-300 ${
+                  isScrolled ? 'h-12 md:h-16' : 'h-24 md:h-32'
+                }`}
+              ></div>
               <div className="flex items-center gap-4">
                 <img 
                   src={dfwLogo} 
                   alt="DFW IT Association" 
-                  className="h-32 md:h-40 w-auto"
+                  className={`w-auto transition-all duration-300 ${
+                    isScrolled ? 'h-20 md:h-24' : 'h-32 md:h-40'
+                  }`}
                 />
                 <div className="text-white">
                   <div className="text-2xl md:text-3xl font-bold tracking-tight">DFW IT</div>

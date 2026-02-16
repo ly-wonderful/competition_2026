@@ -6,51 +6,10 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { motion } from 'framer-motion';
 import { 
-  ArrowRight, 
-  Calendar, 
-  MapPin, 
-  Trophy, 
-  Users, 
-  Lightbulb, 
-  Rocket,
-  Brain,
-  Sparkles,
-  Target,
-  Award,
   Building2
 } from 'lucide-react';
 
 export default function Home() {
-  const features = [
-    {
-      icon: Trophy,
-      title: '$$$ in Prizes',
-      description: 'Cash prizes, mentorship opportunities, and investor connections await the winners.'
-    },
-    {
-      icon: Users,
-      title: 'Network with Industry Leaders',
-      description: 'Connect with AI experts, venture capitalists, and tech executives from top companies.'
-    },
-    {
-      icon: Lightbulb,
-      title: 'Showcase Your Innovation',
-      description: 'Present your AI solution to a panel of distinguished judges and potential investors.'
-    },
-    {
-      icon: Rocket,
-      title: 'Launch Your Startup',
-      description: 'Get the resources and exposure you need to take your startup to the next level.'
-    }
-  ];
-
-  const timeline = [
-    { date: 'January 15, 2026', event: 'Registration Opens' },
-    { date: 'March 31, 2026', event: 'Registration Closes' },
-    { date: 'April 15, 2026', event: 'Finalist Announcement' },
-    { date: 'May 10, 2026', event: 'Grand Finals & Demo Day' }
-  ];
-
   const stats = [
     { value: '200+', label: 'Teams Expected' },
     { value: '$$$', label: 'Prize Pool' },
@@ -121,7 +80,7 @@ export default function Home() {
                 <CardContent className="p-6 space-y-6">
                   <div>
                     <div className="inline-block bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium mb-3">
-                      {Math.ceil((new Date('2026-05-10') - new Date()) / (1000 * 60 * 60 * 24))} more days to deadline
+                      {Math.ceil((new Date('2026-05-10').getTime() - Date.now()) / (1000 * 60 * 60 * 24))} more days to deadline
                     </div>
                     <div className="mb-4">
                       <Link to={createPageUrl('Rules')} className="text-blue-600 hover:underline text-sm">

@@ -3,9 +3,11 @@
 import * as React from "react"
 import * as ProgressPrimitive from "@radix-ui/react-progress"
 
+/** @typedef {import("react").ForwardRefRenderFunction<any, any>} ForwardRefAny */
+
 import { cn } from "@/lib/utils"
 
-const Progress = React.forwardRef(({ className, value, ...props }, ref) => (
+const Progress = React.forwardRef(/** @type {ForwardRefAny} */ (({ className, value, ...props }, ref) => (
   <ProgressPrimitive.Root
     ref={ref}
     className={cn(
@@ -21,3 +23,4 @@ const Progress = React.forwardRef(({ className, value, ...props }, ref) => (
 Progress.displayName = ProgressPrimitive.Root.displayName
 
 export { Progress }
+

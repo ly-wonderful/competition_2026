@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { apiClient } from '@/api/apiClient';
-import { useNavigate } from 'react-router-dom';
 import { createPageUrl } from '../utils';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -24,7 +23,6 @@ import {
   User, 
   Building2, 
   Lightbulb,
-  X,
   Loader2
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -55,7 +53,6 @@ const organizationTypes = [
 ];
 
 export default function Register() {
-  const navigate = useNavigate();
   const [step, setStep] = useState(1);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);

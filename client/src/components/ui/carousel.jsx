@@ -2,6 +2,8 @@ import * as React from "react"
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowLeft, ArrowRight } from "lucide-react"
 
+/** @typedef {import("react").ForwardRefRenderFunction<any, any>} ForwardRefAny */
+
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 
@@ -17,7 +19,7 @@ function useCarousel() {
   return context
 }
 
-const Carousel = React.forwardRef((
+const Carousel = React.forwardRef(/** @type {ForwardRefAny} */ ((
   {
     orientation = "horizontal",
     opts,
@@ -109,10 +111,10 @@ const Carousel = React.forwardRef((
       </div>
     </CarouselContext.Provider>)
   );
-})
+}))
 Carousel.displayName = "Carousel"
 
-const CarouselContent = React.forwardRef(({ className, ...props }, ref) => {
+const CarouselContent = React.forwardRef(/** @type {ForwardRefAny} */ (({ className, ...props }, ref) => {
   const { carouselRef, orientation } = useCarousel()
 
   return (
@@ -127,10 +129,10 @@ const CarouselContent = React.forwardRef(({ className, ...props }, ref) => {
         {...props} />
     </div>)
   );
-})
+}))
 CarouselContent.displayName = "CarouselContent"
 
-const CarouselItem = React.forwardRef(({ className, ...props }, ref) => {
+const CarouselItem = React.forwardRef(/** @type {ForwardRefAny} */ (({ className, ...props }, ref) => {
   const { orientation } = useCarousel()
 
   return (
@@ -145,10 +147,10 @@ const CarouselItem = React.forwardRef(({ className, ...props }, ref) => {
       )}
       {...props} />)
   );
-})
+}))
 CarouselItem.displayName = "CarouselItem"
 
-const CarouselPrevious = React.forwardRef(({ className, variant = "outline", size = "icon", ...props }, ref) => {
+const CarouselPrevious = React.forwardRef(/** @type {ForwardRefAny} */ (({ className, variant = "outline", size = "icon", ...props }, ref) => {
   const { orientation, scrollPrev, canScrollPrev } = useCarousel()
 
   return (
@@ -166,10 +168,10 @@ const CarouselPrevious = React.forwardRef(({ className, variant = "outline", siz
       <span className="sr-only">Previous slide</span>
     </Button>)
   );
-})
+}))
 CarouselPrevious.displayName = "CarouselPrevious"
 
-const CarouselNext = React.forwardRef(({ className, variant = "outline", size = "icon", ...props }, ref) => {
+const CarouselNext = React.forwardRef(/** @type {ForwardRefAny} */ (({ className, variant = "outline", size = "icon", ...props }, ref) => {
   const { orientation, scrollNext, canScrollNext } = useCarousel()
 
   return (
@@ -187,7 +189,8 @@ const CarouselNext = React.forwardRef(({ className, variant = "outline", size = 
       <span className="sr-only">Next slide</span>
     </Button>)
   );
-})
+}))
 CarouselNext.displayName = "CarouselNext"
 
 export { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext };
+

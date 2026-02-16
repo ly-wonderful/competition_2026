@@ -1,9 +1,11 @@
 import * as React from "react"
 import * as SeparatorPrimitive from "@radix-ui/react-separator"
 
+/** @typedef {import("react").ForwardRefRenderFunction<any, any>} ForwardRefAny */
+
 import { cn } from "@/lib/utils"
 
-const Separator = React.forwardRef((
+const Separator = React.forwardRef(/** @type {ForwardRefAny} */ ((
   { className, orientation = "horizontal", decorative = true, ...props },
   ref
 ) => (
@@ -21,3 +23,4 @@ const Separator = React.forwardRef((
 Separator.displayName = SeparatorPrimitive.Root.displayName
 
 export { Separator }
+
